@@ -1,0 +1,36 @@
+# Binaries
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build/test outputs
+*.test
+*.out
+coverage.out
+
+# Local databases and scan artifacts
+*.db
+*.sqlite
+scan-*.json
+diff*.json
+diff*.txt
+
+# Local workspace artifacts
+artifacts/
+.tmp/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
